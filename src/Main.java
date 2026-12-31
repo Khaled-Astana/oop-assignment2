@@ -17,6 +17,16 @@ public class Main {
         BankAccount a = new BankAccount(khaled, 500, 1234);
         System.out.println(a.toString());
 
+
+        SavingsAccount s = new SavingsAccount(khaled, 1000, 4321, 3.0);
+
+        System.out.println(s);
+        s.addInterest();
+
+        System.out.println(s.getBalance());
+        s.applyMonthlyFee();
+        System.out.println(s.getBalance());
+
     }
 }
 
