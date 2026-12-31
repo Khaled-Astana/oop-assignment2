@@ -9,10 +9,13 @@ public class Main {
 
 
 
-        Customer k = new Customer("Khaled", "+77001112233");
-        System.out.println(k);
-        k.setPhone("+77009998877");
-        System.out.println(k);
+        Customer khaled = new Customer("Khaled", "+77001112233");
+        System.out.println(khaled);
+        khaled.setPhone("+77009998877");
+        System.out.println(khaled);
+
+        BankAccount a = new BankAccount(khaled, 500, 1234);
+        System.out.println(a.toString());
 
     }
 }
