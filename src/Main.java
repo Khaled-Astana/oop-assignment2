@@ -27,6 +27,20 @@ public class Main {
         s.applyMonthlyFee();
         System.out.println(s.getBalance());
 
+
+
+        StudentSavingsAccount st = new StudentSavingsAccount(khaled, 500, 7777, 5.0);
+        System.out.println(st);
+
+        st.deposit(100);
+
+        st.addInterest();
+        System.out.println(st.getBalance());
+        st.applyMonthlyFee();
+
+        System.out.println(st.getBalance());
+
+
     }
 }
 

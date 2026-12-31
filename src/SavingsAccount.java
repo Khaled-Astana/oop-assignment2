@@ -1,13 +1,13 @@
 public class SavingsAccount extends BankAccount {
 
-    private double interestRate;   // percent, e.g. 3.0 = 3%
+    private double interestRate;
 
     public SavingsAccount(Customer owner, double balance, int pin, double interestRate) {
 
         super(owner, balance, pin);
 
         if (interestRate <= 0 || interestRate > 20) {
-            throw new IllegalArgumentException("Interest rate must be between 0 and 20");
+            throw new IllegalArgumentException(" Interest rate must be between 0 and 20");
         }
         this.interestRate = interestRate;
 
@@ -30,7 +30,7 @@ public class SavingsAccount extends BankAccount {
     @Override
     public void withdraw(double amount) {
         if (amount > 1000) {
-            throw new IllegalArgumentException("Savings limit is 1000 per withdraw");
+            throw new IllegalArgumentException(" Savings limit is 1000 per withdraw ");
         }
         super.withdraw(amount);
     }
