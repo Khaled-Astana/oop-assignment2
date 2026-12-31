@@ -1,4 +1,5 @@
 ### My additions ###
+out/
 .idea/
 *.iml
 *.class
