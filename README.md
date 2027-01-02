@@ -62,3 +62,10 @@ All invalid values throw `IllegalArgumentException`.
 ## AI disclosure
 I used Claude (AI) to explain OOP concepts and to review my code step by step.
 I wrote and tested the code myself, and I can explain every line.
+
+## UML
+![UML Class Diagram](UML_Class_Diagram.png)
+
+## Testing
+Run `BankAccountTest.java`. It has 10 PASS/FAIL checks: overridden methods,
+inherited methods, aggregation, composition, a boundary case and invalid values.
